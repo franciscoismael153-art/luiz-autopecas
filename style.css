@@ -1,0 +1,27 @@
+body{
+
+font-family: Arial;
+background: #111;
+color: white;
+text-align: center;
+
+}
+
+.logo{
+
+width:200px;
+margin-top:20px;
+
+}
+
+a{
+
+display:inline-block;
+margin:10px;
+padding:10px 20px;
+background:red;
+color:white;
+text-decoration:none;
+border-radius:10px;
+
+}
